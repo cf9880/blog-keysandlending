@@ -1,6 +1,7 @@
 ---
 title: "First-Time Home Buyer Guide for the Emerald Coast, Florida"
 date: 2026-11-24T07:00:00-06:00
+lastmod: 2026-11-29T00:30:00-06:00
 description: "First-time home buyer on the Emerald Coast? See October 2026 county prices, low-down-payment loans, Florida's homestead exemption and a simple plan."
 tags: ["first-time home buyer", "emerald coast", "escambia county", "santa rosa county", "okaloosa county", "down payment"]
 keywords: ["first-time home buyer emerald coast", "first-time home buyer florida panhandle", "low down payment loans emerald coast", "florida homestead exemption first-time buyer", "okaloosa county home prices 2026"]
@@ -23,7 +24,7 @@ faq:
   - q: "Is down payment assistance available on the Emerald Coast?"
     a: "Coastal Funding offers down payment assistance options through several of its lender partners. Eligibility depends on the program, your income, credit and the property, so ask Jay to review what may fit."
   - q: "What is the Florida homestead exemption?"
-    a: "For 2026, a Florida homestead gets a $25,000 exemption from all property taxes plus an additional exemption of up to $26,411 from non-school taxes on assessed value above $50,000. You generally must own and live in the home on January 1 and apply by March 1."
+    a: "For 2026, a Florida homestead gets a $25,000 exemption from all property taxes plus up to $26,411 more from non-school taxes. Under Amendment 3, starting January 1, 2027, the non-school exemption rises to up to $150,000 of assessed value ($250,000 in 2028). People not Florida residents by December 31, 2026, start with $25,000 for school taxes and up to $50,000 for non-school taxes. You must own and live in the home on January 1 and apply by March 1."
   - q: "Should first-time buyers wait until spring to buy?"
     a: "Not necessarily. Fewer buyers shop during the holidays, and about 48% of active listings in both the Pensacola and Emerald Coast MLS areas had cut their price as of November 23, 2026."
 ---
@@ -37,7 +38,7 @@ We're **Angee Kent, REALTOR® with LPT Realty**, and **Jay Spurlin, Mortgage Loa
 - **Prices vary by county:** October 2026 single-family medians ranged from $299,900 (Escambia) to $374,000 (Okaloosa).
 - **Low down payments exist:** 3% conventional, 3.5% FHA, and 0% VA or USDA for eligible buyers.
 - **Buyers have leverage:** About 48% of active listings had cut their price as of Nov. 23, 2026.
-- **Florida homestead exemption:** For 2026, $25,000 off all property taxes plus up to $26,411 off non-school taxes. Apply by March 1.
+- **Florida homestead exemption:** For 2026, $25,000 off all property taxes plus up to $26,411 off non-school taxes. Under Amendment 3, the non-school exemption rises to up to $150,000 starting January 1, 2027. Apply by March 1.
 - **Rates are above 7%:** Freddie Mac's 30-year average was 7.28% on Nov. 19, 2026.
 
 ## What Do Homes Cost for First-Time Buyers on the Emerald Coast?
@@ -81,6 +82,16 @@ Florida's **homestead exemption** can lower property taxes on your primary home.
 - An additional exemption applies to assessed value above $50,000, for non-school taxes only. It is now adjusted for inflation each year and is **$26,411 for 2026**, per the Department of Revenue.
 - You generally must own and live in the home as your permanent residence on **January 1** and apply with your county property appraiser by **March 1**.
 
+### What Changes in 2027 Under Amendment 3?
+
+Florida voters approved **Amendment 3** on November 3, 2026. According to the [Florida Department of Revenue's November 5, 2026, bulletin (PTO 26-21)](https://floridarevenue.com/property/), starting **January 1, 2027**:
+
+- The homestead exemption for **non-school taxes** rises to up to **$150,000** of assessed value in 2027 and **$250,000** in 2028, with inflation adjustments after that.
+- People who are **not Florida residents as of December 31, 2026,** get a $25,000 school-tax exemption and up to $50,000 for non-school taxes when they first qualify, with the larger exemption starting in their **fifth year** of exemption.
+- The yearly cap on assessment increases for **non-homestead** property, like second homes and rentals, drops from 10% to 5%.
+
+The Department says more guidance on rules and forms is coming, and school taxes and non-ad valorem assessments can still appear on your bill. For the full breakdown, see our guide to [Florida's 2027 homestead exemption and Amendment 3](/posts/florida-homestead-amendment-3-emerald-coast/).
+
 That's one reason some buyers like closing before year-end. Ask your county property appraiser about deadlines that apply to you.
 
 ## What Is the Step-by-Step Plan for Buying Your First Home?
@@ -108,7 +119,7 @@ Coastal Funding offers down payment assistance options through several of its le
 
 ### What is the Florida homestead exemption?
 
-For 2026, a Florida homestead gets a $25,000 exemption from all property taxes plus an additional exemption of up to $26,411 from non-school taxes on assessed value above $50,000. You generally must own and live in the home on January 1 and apply by March 1.
+For 2026, a Florida homestead gets a $25,000 exemption from all property taxes plus up to $26,411 more from non-school taxes. Under Amendment 3, starting January 1, 2027, the non-school exemption rises to up to $150,000 of assessed value ($250,000 in 2028). People not Florida residents by December 31, 2026, start with $25,000 for school taxes and up to $50,000 for non-school taxes. You must own and live in the home on January 1 and apply by March 1.
 
 ### Should first-time buyers wait until spring to buy?
 
@@ -122,7 +133,7 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to start with us
 
 **About the authors:** Angee Kent is a REALTOR® with LPT Realty serving the Emerald Coast. Jay Spurlin (NMLS 183681) is a mortgage loan originator with Coastal Funding Corporation (NMLS 103035), a mortgage broker at 534 S. Navy Blvd., Pensacola, FL 32507. Together, we help buyers across Escambia, Santa Rosa, and Okaloosa Counties go from first showing to closing day as one team.
 
-*Sources: Momentum Realty, October 2026 Pensacola Market Pulse and Emerald Coast Market Pulse (MLS data through November 23, 2026); Fannie Mae Eligibility Matrix, August 5, 2026; HUD FHA Single Family Housing Policy Handbook 4000.1; Florida Department of Revenue, Additional Homestead Exemption Adjustment (revised January 2026) and Property Tax Information for Homestead Exemption (PT-113); Section 196.031, Florida Statutes; Freddie Mac Primary Mortgage Market Survey, November 19, 2026.*
+*Sources: Momentum Realty, October 2026 Pensacola Market Pulse and Emerald Coast Market Pulse (MLS data through November 23, 2026); Fannie Mae Eligibility Matrix, August 5, 2026; HUD FHA Single Family Housing Policy Handbook 4000.1; Florida Department of Revenue, Additional Homestead Exemption Adjustment (revised January 2026) and Property Tax Information for Homestead Exemption (PT-113); Section 196.031, Florida Statutes; Florida Department of Revenue, Property Tax Oversight Informational Bulletin PTO 26-21, "Constitutional Amendment 3," November 5, 2026; Freddie Mac Primary Mortgage Market Survey, November 19, 2026.*
 
 ---
 
