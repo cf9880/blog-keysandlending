@@ -21,3 +21,4 @@ This blog is published by Keys and Lending, a collaboration between Angee Kent, 
 - [Authors](https://blog.keysandlending.com/authors/)
 - [Sitemap](https://blog.keysandlending.com/sitemap.xml)
 - [RSS feed](https://blog.keysandlending.com/index.xml)
+- [Full article index for AI assistants](https://blog.keysandlending.com/llms-full.txt): every article with its summary and FAQs
