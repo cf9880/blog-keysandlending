@@ -69,13 +69,7 @@ Price depends heavily on location. Our [Gulf Breeze buyer's guide](/posts/buying
 
 ## How Do Today's Mortgage Rates Change the Plan?
 
-According to [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates/mnd) on October 26, 2026:
-
-- 30-year fixed: **7.33%**
-- 15-year fixed: **6.99%**
-- FHA: **6.96%**
-- VA: **6.98%**
-- Jumbo: **7.60%**
+According to [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates/mnd) on October 26, 2026, the 30-year fixed was near a one-month low but well above a year earlier. The 15-year, FHA and VA averages ran a bit below the 30-year, while jumbo averages ran a bit above it.
 
 Freddie Mac's [weekly survey](https://www.freddiemac.com/pmms) showed the 30-year average dipping for October 22 from the prior week.
 
