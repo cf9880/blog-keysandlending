@@ -1,6 +1,7 @@
 ---
 title: "Gulf Breeze & Navarre Winter Home Buying: Our Team Plan"
 date: 2026-10-26T20:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Winter home buying in Gulf Breeze and Navarre: Santa Rosa County December sales, today's rates, off-season beach tips, and a realtor-lender holiday plan."
 tags: ["winter home buying gulf breeze", "navarre fl homes", "santa rosa county real estate", "holiday home buying", "mortgage rates"]
 keywords: ["winter home buying gulf breeze", "buying a home in navarre in december", "santa rosa county housing market", "realtor and lender team"]
@@ -21,7 +22,7 @@ faq:
   - q: "What did Santa Rosa County homes sell for last December?"
     a: "Realtor.com-based county data showed a $343,700 median sale price in December 2025, essentially flat from a year earlier. The middle half of sales ranged from about $284,450 to $437,200."
   - q: "What are mortgage rates right now?"
-    a: "Mortgage News Daily reported a 7.33% average 30-year fixed rate on October 26, 2026, with jumbo loans at 7.60%. Freddie Mac's October 22 survey showed 7.32%. Your rate depends on your credit, down payment, loan type, and property."
+    a: "In late October 2026, Mortgage News Daily's 30-year fixed index was near a one-month low, with jumbo a bit higher, and Freddie Mac's survey eased slightly; both stayed well above a year earlier. Your rate depends on your credit, down payment, loan type, and property."
   - q: "Should I buy a beach-area home in the off-season?"
     a: "Winter is a good time to see how a home handles cooler, wetter weather and to negotiate with fewer buyers around. Get insurance quotes early, check the FEMA flood zone, and confirm whether a beach property is leasehold."
   - q: "Can we close before December 31?"
@@ -39,7 +40,7 @@ We're **Angee Kent, REALTOR®, LPT Realty**, and **Jay Spurlin, Mortgage Loan Or
 - **December is active:** 387 Santa Rosa County sales in December 2025, up about 17.6% year over year.
 - **Prices held steady:** a $343,700 county median, essentially flat from December 2024.
 - **Gulf Breeze moved too:** about 47 sales and a $410,000 median in December 2025, based on MLS data.
-- **Rates today:** 7.33% average 30-year fixed and 7.60% jumbo (Mortgage News Daily, October 26, 2026).
+- **Rates today:** near a one-month low, with jumbo a bit higher (Mortgage News Daily, October 26, 2026).
 - **Team timing:** go under contract by late November for a December closing.
 
 ## Is Winter a Good Time to Buy in Gulf Breeze and Navarre?
@@ -76,7 +77,7 @@ According to [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-ra
 - VA: **6.98%**
 - Jumbo: **7.60%**
 
-Freddie Mac's [weekly survey](https://www.freddiemac.com/pmms) showed a 7.32% average 30-year rate for October 22, down from 7.40% the prior week.
+Freddie Mac's [weekly survey](https://www.freddiemac.com/pmms) showed the 30-year average dipping for October 22 from the prior week.
 
 **Jay's side of the plan:** get a full preapproval, not just a quick estimate. Compare conforming and jumbo pricing if you're shopping waterfront homes. Run the payment with real insurance quotes, because wind and flood premiums can change the budget as much as the rate does.
 
@@ -130,7 +131,7 @@ The median was $343,700, and the middle half of sales ranged from about $284,450
 
 ### What are mortgage rates right now?
 
-Mortgage News Daily put the 30-year fixed average at 7.33% on October 26, 2026, with jumbo at 7.60%. Your rate depends on your situation.
+Mortgage News Daily showed the 30-year fixed near a one-month low on October 26, 2026, with jumbo a bit higher. Your rate depends on your situation.
 
 ### Should I buy a beach-area home in the off-season?
 
@@ -156,4 +157,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to start with ou
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

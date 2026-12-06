@@ -1,6 +1,7 @@
 ---
 title: "Emerald Coast Housing Market Update: November 2026"
 date: 2026-11-01T18:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Emerald Coast housing market for November 2026: home prices in Escambia, Santa Rosa and Okaloosa, days on market, rates and what buyers and sellers can do."
 tags: ["emerald coast", "housing market", "escambia county", "santa rosa county", "okaloosa county", "market update"]
 keywords: ["emerald coast housing market", "emerald coast home prices 2026", "okaloosa county home prices", "santa rosa county housing market", "escambia county home prices"]
@@ -23,12 +24,12 @@ faq:
   - q: "How long does it take to sell a home on the Emerald Coast?"
     a: "Median days on market in September 2026 ranged from about 36 in Santa Rosa County to about 43 in Okaloosa County."
   - q: "What are mortgage rates on the Emerald Coast?"
-    a: "Lenders price loans off national markets. Freddie Mac's 30-year average was 7.24% on October 29, 2026. Your rate depends on credit, down payment, and loan type."
+    a: "Lenders price loans off national markets. Freddie Mac's 30-year average eased in late October 2026. Your rate depends on credit, down payment, and loan type."
   - q: "Is late fall a good time to buy on the Emerald Coast?"
     a: "It can be. Fewer buyers shop around the holidays, and with homes taking five or more weeks to sell, sellers are often open to helping with closing costs."
 ---
 
-**The Emerald Coast housing market is balanced to buyer-leaning heading into winter 2026. September single-family medians were $307,900 in Escambia County, $353,455 in Santa Rosa County, and $385,000 in Okaloosa County. Homes took about five to seven weeks to sell, and 30-year rates eased to about 7.24%.**
+**The Emerald Coast housing market is balanced to buyer-leaning heading into winter 2026. September single-family medians were $307,900 in Escambia County, $353,455 in Santa Rosa County, and $385,000 in Okaloosa County. Homes took about five to seven weeks to sell, and 30-year rates eased to a six-week low.**
 
 We're **Angee Kent, REALTOR® with LPT Realty**, and **Jay Spurlin, Mortgage Loan Originator (NMLS 183681)** with Coastal Funding Corporation. Each month we look at the numbers together, so you get the house side and the loan side in one place. Here's what the latest data says about Escambia, Santa Rosa, and Okaloosa Counties.
 
@@ -37,7 +38,7 @@ We're **Angee Kent, REALTOR® with LPT Realty**, and **Jay Spurlin, Mortgage Loa
 - **Prices are mixed:** Okaloosa's median rose 10.0% from a year earlier, Escambia's rose 2.6%, and Santa Rosa's dipped 0.4%.
 - **Homes sell in about 36 to 43 days** at the median, so buyers rarely need to rush.
 - **Supply favors buyers more in Okaloosa:** about 6.2 months in the Emerald Coast MLS area, versus about 3.2 months in the Pensacola MLS area.
-- **Rates eased in October:** Freddie Mac's 30-year average was 7.24% on Oct. 29, down from 7.32% the week before.
+- **Rates eased in October:** Freddie Mac's 30-year average dipped on Oct. 29 from the week before.
 - **Late fall is a good time to negotiate,** especially for seller help with closing costs.
 
 ## What Are Home Prices on the Emerald Coast Right Now?
@@ -63,14 +64,13 @@ Angee's view from the field: sellers who price right from day one are still gett
 
 ## What Are Mortgage Rates Doing?
 
-| Measure | Latest reading |
+| Measure | Latest trend |
 |---|---|
-| Freddie Mac 30-year fixed (Oct. 29, 2026) | 7.24% |
-| Freddie Mac 15-year fixed (Oct. 29, 2026) | 6.60% |
-| Mortgage News Daily 30-year VA (Oct. 30, 2026) | 6.91% |
-| Mortgage News Daily 30-year FHA (Oct. 30, 2026) | 6.90% |
+| Freddie Mac 30-year fixed (Oct. 29, 2026) | Eased to a six-week low, still above a year ago |
+| Freddie Mac 15-year fixed (Oct. 29, 2026) | Below the 30-year average |
+| Mortgage News Daily 30-year VA and FHA (Oct. 30, 2026) | A bit below conventional rates |
 
-*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms) and Mortgage News Daily. Market averages, not offers.*
+*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms) and Mortgage News Daily. Market trends, not offers.*
 
 The Federal Reserve held rates steady on Oct. 28, 2026, but two officials voted for a hike, so rates could stay volatile into December. Jay's take: lock when the payment fits your budget, and ask about float-down options if your lender offers one.
 
@@ -107,7 +107,7 @@ Median days on market in September 2026 ranged from about 36 in Santa Rosa Count
 
 ### What are mortgage rates on the Emerald Coast?
 
-Lenders price loans off national markets. Freddie Mac's 30-year average was 7.24% on October 29, 2026. Your rate depends on credit, down payment, and loan type.
+Lenders price loans off national markets. Freddie Mac's 30-year average eased in late October 2026. Your rate depends on credit, down payment, and loan type.
 
 ### Is late fall a good time to buy on the Emerald Coast?
 
@@ -125,4 +125,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to start with ou
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

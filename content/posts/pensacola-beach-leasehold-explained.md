@@ -1,7 +1,7 @@
 ---
 title: "Pensacola Beach Leasehold Homes: What Buyers Need to Know"
 date: 2026-10-21T06:20:00-05:00
-lastmod: 2026-10-21T07:20:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Pensacola Beach leasehold explained: who owns the land, lease fees and taxes, how financing works, and what buyers should check after Hurricane Isaias."
 tags: ["pensacola beach leasehold", "pensacola beach homes", "santa rosa island authority", "leasehold mortgage", "beach condo financing"]
 author: "Keys and Lending — Angee Kent + Jay Spurlin"
@@ -118,4 +118,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/). Angee will help
 
 *Sources: Santa Rosa Island Authority; Fannie Mae Selling Guide B2-3-03; Pensacola News Journal (Aug. 23, 2018); Island Times; WEAR News (Oct. 20, 2026); Beyond Pensacola (Pensacola MLS, September 2026); FHFA 2026 loan limits; U.S. Department of the Interior; National Park Service. This is general information, not legal or tax advice. Consult a real estate attorney or title professional about any specific lease.*
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

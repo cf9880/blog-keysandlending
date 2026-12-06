@@ -1,7 +1,7 @@
 ---
 title: "Best Mortgage Lender in Gulf Breeze & Navarre? How to Choose"
 date: 2026-10-22T15:30:00-05:00
-lastmod: 2026-10-22T15:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Looking for the best mortgage lender in Gulf Breeze or Navarre, FL? A REALTOR® and loan officer share a lender checklist, local stats, loans and refi tips."
 tags: ["best mortgage lender gulf breeze fl", "mortgage lender navarre fl", "realtor and lender team", "santa rosa county home loans", "refinance gulf breeze", "pace fl mortgage", "first time home buyer gulf breeze", "pensacola mortgage lender"]
 author: "Keys and Lending — Angee Kent + Jay Spurlin"
@@ -24,7 +24,7 @@ faq:
   - q: "Can I use a VA or USDA loan in Santa Rosa County?"
     a: "Eligible veterans and service members can use VA loans with $0 down anywhere in the area. USDA loans also offer $0 down, but only in eligible areas with income limits, so check the address on USDA's eligibility map."
   - q: "Should I refinance my Gulf Breeze or Navarre home in 2026?"
-    a: "With Freddie Mac's 30-year average at 7.32% on Oct. 22, 2026, a rate-only refinance won't help many homeowners. A refinance or HELOC can still help to drop FHA mortgage insurance, take cash out for storm repairs, or move to a fixed rate."
+    a: "With Freddie Mac's 30-year average well above year-earlier levels in late October 2026, a rate-only refinance won't help many homeowners. A refinance or HELOC can still help to drop FHA mortgage insurance, take cash out for storm repairs, or move to a fixed rate."
   - q: "Do you help buyers in Pace, Milton, and Pensacola too?"
     a: "Yes. Angee and Jay help buyers across Pensacola, Gulf Breeze, Navarre, Pace, Milton, Midway, and Pensacola Beach."
   - q: "How long does it take to close in Gulf Breeze or Navarre?"
@@ -41,7 +41,7 @@ We're **Angee Kent, REALTOR®, LPT Realty** and **Jay Spurlin, Mortgage Loan Ori
 - **Compare 3+ Loan Estimates** on the same day; look at APR and fees, not just the rate.
 - **Gulf Breeze is two markets:** $385,000 median in 32563 vs. $772,500 in 32561 (September 2026).
 - **Navarre (32566):** $421,000 median with about 5.8 months of supply, which means more choices for buyers.
-- **Rates:** Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026.
+- **Rates:** Freddie Mac's 30-year average eased slightly in late October 2026 but stayed well above a year earlier.
 - **A realtor and lender team** keeps offers, financing, and deadlines in sync.
 
 ## What makes the best mortgage lender in Gulf Breeze and Navarre?
@@ -107,7 +107,7 @@ Buying on the island? Read [Pensacola Beach Leasehold Homes](/posts/pensacola-be
 
 ## Refinancing: what current homeowners should know
 
-Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026, up from 6.19% a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). A rate-only refinance won't help many local homeowners right now, but a refinance or HELOC (home equity line of credit) can still make sense to:
+Freddie Mac's 30-year average in late October 2026 was well above where it stood a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). A rate-only refinance won't help many local homeowners right now, but a refinance or HELOC (home equity line of credit) can still make sense to:
 
 - **Drop FHA mortgage insurance** by moving to conventional once you have enough equity.
 - **Take cash out** for storm repairs, a new roof, or debt payoff.
@@ -129,4 +129,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to start your ho
 
 *Sources: Freddie Mac PMMS, Oct. 22, 2026; Beyond Pensacola (Pensacola MLS, September 2026, ZIPs 32563, 32561, 32566); FHFA 2026 conforming loan limits; USDA; Consumer Financial Protection Bureau; National Park Service; Navarre Beach Fishing Pier. Figures change; timelines are typical estimates, not guarantees.*
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

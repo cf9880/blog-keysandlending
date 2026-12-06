@@ -1,6 +1,7 @@
 ---
 title: "Buying a Home in Destin FL: 2026 Prices, History and Tips"
 date: 2026-11-26T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Buying a home in Destin FL? See October 2026 prices, Destin's fishing-village history, Florida condo rules and loan tips from Angee Kent and Jay Spurlin."
 tags: ["destin fl", "okaloosa county", "emerald coast", "home buying", "condos", "local guide"]
 keywords: ["buying a home in destin fl", "destin fl home prices 2026", "destin condo buyer guide", "destin fl history", "okaloosa county mortgage"]
@@ -93,7 +94,7 @@ Loan choice depends on how you'll use the home:
 - **Military buyers:** VA loans can help with no down payment for eligible borrowers with full entitlement. See our [Eglin and Hurlburt PCS guide](/posts/buying-home-near-eglin-afb-hurlburt-field/).
 - **Higher-priced homes:** loans above $855,400 are usually jumbo loans, which often need more down and more reserves.
 
-Rates eased into Thanksgiving. Freddie Mac's 30-year fixed averaged **7.21%** as of November 25, 2026, down from 7.28% a week earlier. These are national averages, not offers.
+Rates eased into Thanksgiving. Freddie Mac's 30-year fixed average dipped the week of November 25, 2026, from a week earlier. These are national trends, not offers.
 
 ### Budget for insurance
 
@@ -137,4 +138,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to connect with 
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

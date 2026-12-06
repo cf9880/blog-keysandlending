@@ -1,6 +1,7 @@
 ---
 title: "FHA Loan on the Emerald Coast: 2026 Limits and Buyer Tips"
 date: 2026-11-19T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "FHA loan Emerald Coast guide: 2026 limits for Escambia, Santa Rosa and Okaloosa, down payment, mortgage insurance and tips from Angee Kent and Jay Spurlin."
 tags: ["fha loan", "emerald coast", "first-time home buyer", "escambia county", "santa rosa county", "okaloosa county", "keys and lending"]
 keywords: ["FHA loan Emerald Coast", "FHA loan limits Okaloosa County 2026", "FHA loan limit Escambia County", "FHA loan Santa Rosa County", "FHA mortgage insurance 2026"]
@@ -62,7 +63,7 @@ These limits cover the large majority of homes in the area. Our [Emerald Coast h
 
 - **Upfront MIP: 1.75%** of the base loan amount, usually financed.
 - **Annual MIP: 0.55%** for most borrowers, after HUD's 2023 reduction ([Mortgagee Letter 2023-05](https://www.hud.gov/sites/default/files/OCHCO/documents/2023-05hsgml.pdf)). With less than 10% down, it generally lasts for the life of the loan.
-- **Interest rate:** set by the lender. Mortgage News Daily's index put the 30-year FHA rate at 7.04% on November 18, 2026, versus 7.46% for a top-tier 30-year conventional loan. Freddie Mac's 30-year conventional average was 7.11% on November 12, 2026. Your rate depends on your credit and loan details.
+- **Interest rate:** set by the lender. Mortgage News Daily's index showed the 30-year FHA rate running below a top-tier 30-year conventional loan in mid-November 2026, and Freddie Mac's conventional average eased to a seven-week low on November 12. Your rate depends on your credit and loan details.
 
 Jay's tip: compare FHA side by side with conventional. With strong credit and a larger down payment, conventional mortgage insurance may cost less over time. With a lower score, FHA often comes out ahead.
 
@@ -122,4 +123,4 @@ Visit **[www.keysandlending.com](https://www.keysandlending.com/)** to get start
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. All loans are subject to credit approval, underwriting guidelines and property eligibility. Down payment assistance eligibility is not guaranteed. Rates shown are market averages, not offers.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. All loans are subject to credit approval, underwriting guidelines and property eligibility. Down payment assistance eligibility is not guaranteed. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

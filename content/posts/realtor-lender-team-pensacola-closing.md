@@ -1,7 +1,7 @@
 ---
 title: "Realtor and Lender Team in Pensacola: How It Speeds Closing"
 date: 2026-10-21T06:30:00-05:00
-lastmod: 2026-10-21T07:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "How a realtor and lender team in Pensacola speeds up closing: preapproval, offer strategy, a 30-45 day timeline, and fall 2026 tips from Angee and Jay."
 tags: ["realtor and lender team pensacola", "pensacola home buying timeline", "preapproval", "closing process", "gulf breeze", "navarre"]
 author: "Keys and Lending — Angee Kent + Jay Spurlin"
@@ -78,7 +78,7 @@ Here's a typical path for a financed purchase. Every deal is different.
 
 ## Why does teamwork matter more right now?
 
-**Rates are higher.** Freddie Mac's 30-year average was **7.40%** on October 15, 2026, up from 6.27% a year earlier. Small changes in price, credits, or rate buydowns can change your payment a lot, so we run the numbers before you offer.
+**Rates are higher.** Freddie Mac's 30-year average in mid-October 2026 was well above where it stood a year earlier. Small changes in price, credits, or rate buydowns can change your payment a lot, so we run the numbers before you offer.
 
 **Sellers are negotiating.** The Pensacola Association of REALTORS® reported **235 pending sales** in September 2026, down 8.9% from a year earlier, and single-family inventory of 3,114 homes. Momentum Realty's market report found that 49% of active Pensacola MLS listings had cut their price as of October 20.
 
@@ -133,4 +133,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to start your ho
 
 *Sources: Freddie Mac PMMS, Oct. 15, 2026; Pensacola Association of REALTORS® September 2026 report (via Emerald Coast Dispatch); Momentum Realty Market Pulse, September 2026; FHFA and HUD 2026 loan limits; NAS Pensacola Air Show; WEAR News, Oct. 20, 2026; University of West Florida. Timelines are typical estimates, not guarantees.*
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

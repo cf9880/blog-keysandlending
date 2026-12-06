@@ -1,7 +1,7 @@
 ---
 title: "First-Time Home Buyer Guide for the Emerald Coast, Florida"
 date: 2026-11-24T07:00:00-06:00
-lastmod: 2026-11-29T00:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "First-time home buyer on the Emerald Coast? See October 2026 county prices, low-down-payment loans, Florida's homestead exemption and a simple plan."
 tags: ["first-time home buyer", "emerald coast", "escambia county", "santa rosa county", "okaloosa county", "down payment"]
 keywords: ["first-time home buyer emerald coast", "first-time home buyer florida panhandle", "low down payment loans emerald coast", "florida homestead exemption first-time buyer", "okaloosa county home prices 2026"]
@@ -39,7 +39,7 @@ We're **Angee Kent, REALTOR® with LPT Realty**, and **Jay Spurlin, Mortgage Loa
 - **Low down payments exist:** 3% conventional, 3.5% FHA, and 0% VA or USDA for eligible buyers.
 - **Buyers have leverage:** About 48% of active listings had cut their price as of Nov. 23, 2026.
 - **Florida homestead exemption:** For 2026, $25,000 off all property taxes plus up to $26,411 off non-school taxes. Under Amendment 3, the non-school exemption rises to up to $150,000 starting January 1, 2027. Apply by March 1.
-- **Rates are above 7%:** Freddie Mac's 30-year average was 7.28% on Nov. 19, 2026.
+- **Rates are elevated:** Freddie Mac's 30-year average rose for a second week on Nov. 19, 2026.
 
 ## What Do Homes Cost for First-Time Buyers on the Emerald Coast?
 
@@ -137,4 +137,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to start with us
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Down payment assistance eligibility is not guaranteed. Rates shown are market averages, not offers.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Down payment assistance eligibility is not guaranteed. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

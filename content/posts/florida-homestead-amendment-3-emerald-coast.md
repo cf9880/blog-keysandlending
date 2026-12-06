@@ -1,6 +1,7 @@
 ---
 title: "Florida Homestead Exemption 2027: Amendment 3 and Your Move"
 date: 2026-11-28T11:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Florida's Amendment 3 raises the homestead exemption to $150,000 in 2027. Why Jan. 1 and Dec. 31, 2026, matter for Emerald Coast buyers, from Angee and Jay."
 tags: ["homestead exemption", "amendment 3", "florida property taxes", "emerald coast", "okaloosa county", "santa rosa county", "escambia county"]
 keywords: ["florida homestead exemption 2027", "florida amendment 3 homestead", "homestead exemption okaloosa county", "moving to florida homestead deadline", "emerald coast property taxes"]
@@ -112,4 +113,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to connect with 
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

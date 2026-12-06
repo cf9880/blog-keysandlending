@@ -1,6 +1,7 @@
 ---
 title: "Buying a Home in Fort Walton Beach FL: 2026 Buyer's Guide"
 date: 2026-11-05T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Buying a home in Fort Walton Beach FL? See September 2026 prices, local history, Okaloosa County loan limits and VA, FHA and conventional loan options."
 tags: ["fort walton beach fl", "okaloosa county", "emerald coast", "va loan", "home buying"]
 keywords: ["buying a home in fort walton beach fl", "fort walton beach fl homes for sale", "fort walton beach housing market", "okaloosa county loan limits 2026", "va loan fort walton beach"]
@@ -75,8 +76,8 @@ Down payment assistance may also be available through several of Jay's lender pa
 
 Here's an illustrative example on a $330,000 home, using Mortgage News Daily's November 4, 2026, averages:
 
-- **VA, $0 down, first use:** A 2.15% funding fee ($7,095) financed, for a loan of about $337,100. Principal and interest at 6.90% would be about $2,220 per month.
-- **FHA, 3.5% down:** With the upfront mortgage insurance financed, principal and interest at 6.89% would be about $2,131 per month, plus monthly mortgage insurance.
+- **VA, $0 down, first use:** The 2.15% funding fee is usually financed, so the loan ends up slightly above the price, with no monthly mortgage insurance.
+- **FHA, 3.5% down:** The upfront mortgage insurance is usually financed, and monthly mortgage insurance is added to principal and interest.
 
 Taxes, insurance, and any HOA dues are extra. These are examples, not quotes.
 

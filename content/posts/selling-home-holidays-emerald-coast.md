@@ -1,6 +1,7 @@
 ---
 title: "Selling Your Emerald Coast Home During the Holidays: 9 Tips"
 date: 2026-11-28T17:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Selling an Emerald Coast home during the holidays? Angee Kent and Jay Spurlin share pricing, staging and timing tips, plus how to buy your next home smoothly."
 tags: ["selling a home", "emerald coast", "holiday staging", "home sellers", "okaloosa county", "santa rosa county"]
 keywords: ["selling a home during the holidays", "selling home emerald coast", "holiday home staging tips", "should i sell my house in december", "sell and buy at the same time florida"]
@@ -78,7 +79,7 @@ When your agent and loan officer work together, your sale and purchase dates lin
 
 ## What Is the Market Like Right Now?
 
-Homes across the Emerald Coast sold in about 36 to 43 days at the median in September 2026, and Okaloosa's median was up 10.0% from a year earlier, per Momentum Realty. Freddie Mac's 30-year average was 7.21% on November 25, 2026. See our [Emerald Coast market update](/posts/emerald-coast-housing-market-november-2026/) for county details.
+Homes across the Emerald Coast sold in about 36 to 43 days at the median in September 2026, and Okaloosa's median was up 10.0% from a year earlier, per Momentum Realty. Freddie Mac's 30-year average stayed near recent highs in late November 2026. See our [Emerald Coast market update](/posts/emerald-coast-housing-market-november-2026/) for county details.
 
 ## Frequently Asked Questions
 
@@ -116,4 +117,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to connect with 
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

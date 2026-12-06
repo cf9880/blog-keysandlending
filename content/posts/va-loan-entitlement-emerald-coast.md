@@ -1,6 +1,7 @@
 ---
 title: "Use Your VA Loan Again: Emerald Coast Veterans Day Guide"
 date: 2026-11-10T06:45:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Can you use your VA loan again? This Veterans Day guide explains restored and remaining entitlement, 2026 funding fees and buying on the Emerald Coast."
 tags: ["va loan", "veterans day", "va entitlement", "emerald coast", "eglin afb", "hurlburt field"]
 keywords: ["use va loan again", "va loan entitlement restoration", "second va loan", "va funding fee 2026", "va loan emerald coast"]
@@ -82,15 +83,15 @@ The [VA funding fee](https://www.va.gov/housing-assistance/home-loans/funding-fe
 | 5% or more | 1.5% | 1.5% |
 | 10% or more | 1.25% | 1.25% |
 
-On a $450,000 purchase with no down payment, that's a $9,675 fee on first use versus $14,850 on a later use. Putting 5% down drops the fee to 1.5% either way.
+On a no-down-payment purchase, that means a noticeably bigger fee on a later use than on first use. Putting 5% down drops the fee to 1.5% either way.
 
 **Who pays no funding fee?** The VA says you're exempt if you receive VA compensation for a service-connected disability, are eligible for it but receive retirement or active-duty pay instead, receive Dependency and Indemnity Compensation as a surviving spouse, have a qualifying pre-discharge rating, or are an active-duty member who received a Purple Heart.
 
 ## What Do Rates and Payments Look Like Right Now?
 
-Mortgage News Daily put the average 30-year VA rate at **6.83%** on November 9, 2026, compared with 7.18% for a 30-year conventional loan. Freddie Mac's weekly survey showed the 30-year fixed at 7.18% on November 5, down for a third straight week.
+Mortgage News Daily showed the average 30-year VA rate running below the 30-year conventional rate on November 9, 2026, and Freddie Mac's weekly survey showed the 30-year fixed down for a third straight week on November 5.
 
-Illustration: a $450,000 home with $0 down on a second use, with the 3.3% fee financed, is a loan of about $464,850. At 6.83%, principal and interest would be about **$3,040 per month**. Taxes, insurance, and any HOA dues are extra. If you're exempt from the fee, the loan would be $450,000 and the payment lower. These are examples, not quotes or rate offers.
+Illustration: a $450,000 home with $0 down on a second use, with the 3.3% fee financed, is a loan of about $464,850. Taxes, insurance, and any HOA dues are added to principal and interest. If you're exempt from the fee, the loan would be $450,000 and the payment lower. Jay can run real numbers for your situation.
 
 ## Why Does This Matter on the Emerald Coast?
 

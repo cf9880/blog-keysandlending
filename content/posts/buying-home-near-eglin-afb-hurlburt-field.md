@@ -1,6 +1,7 @@
 ---
 title: "Buying a Home Near Eglin AFB & Hurlburt Field: PCS Guide"
 date: 2026-10-27T07:15:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "PCSing to Eglin AFB or Hurlburt Field? See 2026 BAH rates, Okaloosa home prices, VA loan fees, and how a realtor-lender team helps you buy from afar."
 tags: ["eglin afb", "hurlburt field", "va loan", "pcs move", "okaloosa county", "military home buying"]
 keywords: ["buying a home near eglin afb", "hurlburt field housing", "pcs to eglin afb", "va loan okaloosa county", "eglin afb bah 2026"]
@@ -82,11 +83,11 @@ The VA funding fee depends on your down payment and whether you've used your ben
 | 5% to less than 10% | 1.5% | 1.5% |
 | 10% or more | 1.25% | 1.25% |
 
-You don't pay the funding fee if you receive VA disability compensation or are a Purple Heart recipient, among other exemptions. Sellers can pay up to 4% in concessions, which can cover items like the funding fee or prepaid costs. Mortgage News Daily reported a 30-year VA average of **6.98%** on October 26, 2026.
+You don't pay the funding fee if you receive VA disability compensation or are a Purple Heart recipient, among other exemptions. Sellers can pay up to 4% in concessions, which can cover items like the funding fee or prepaid costs. Mortgage News Daily's 30-year VA average ran a bit below conventional rates in late October 2026.
 
 ## Payment Example: Can BAH Cover It?
 
-Say an E-5 with dependents buys a $350,000 home with a VA loan, no down payment, and the funding fee financed. At 6.98%, principal and interest would be about $2,375 a month. Taxes and insurance come on top, so check quotes early. That's why Jay runs real numbers with your BAH before Angee shows you homes.
+Say an E-5 with dependents buys a $350,000 home with a VA loan, no down payment, and the funding fee financed. The financed funding fee raises the loan amount slightly, and taxes and insurance come on top of principal and interest, so check quotes early. That's why Jay runs real numbers with your BAH before Angee shows you homes.
 
 ## How Do We Help You Buy From Across the Country?
 
@@ -135,4 +136,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to start with ou
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. BAH figures are for illustration; confirm your rate with the Defense Travel Management Office.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. BAH figures are for illustration; confirm your rate with the Defense Travel Management Office. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

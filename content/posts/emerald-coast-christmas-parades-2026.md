@@ -1,6 +1,7 @@
 ---
 title: "Emerald Coast Christmas Parades 2026: Dates and Routes"
 date: 2026-11-27T12:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Emerald Coast Christmas parades 2026: Niceville, Navarre, Crestview, Fort Walton Beach, Destin and Pensacola dates, times and routes in one local guide."
 tags: ["emerald coast", "christmas parades", "holiday events", "fort walton beach", "destin", "navarre", "crestview", "niceville"]
 keywords: ["emerald coast christmas parades 2026", "fort walton beach christmas parade 2026", "destin christmas parade 2026", "navarre christmas parade 2026", "niceville christmas parade 2026"]
@@ -117,4 +118,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to connect with 
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

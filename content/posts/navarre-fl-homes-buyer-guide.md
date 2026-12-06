@@ -1,7 +1,7 @@
 ---
 title: "Navarre FL Homes: Buyer's Guide to Prices, Loans & Beaches"
 date: 2026-10-21T06:10:00-05:00
-lastmod: 2026-10-21T07:10:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Navarre FL homes guide: September 2026 prices, 5.8 months of supply, second-home and DSCR loan options, plus the pier and sea turtle center locals love."
 tags: ["navarre fl homes", "navarre real estate", "second home loan", "dscr loan", "navarre beach", "santa rosa county"]
 author: "Keys and Lending — Angee Kent + Jay Spurlin"
@@ -116,4 +116,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to search with A
 
 *Sources: Beyond Pensacola (Pensacola MLS, September 2026, ZIP 32566); Redfin, September 2026; Realtor.com, October 2026; HUD 2026 FHA limits; U.S. Department of the Interior testimony on S. 770; WUWF, October 2026; Navarre Beach Fishing Pier; Navarre Beach Sea Turtle Conservation Center. Hours and fees may change.*
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

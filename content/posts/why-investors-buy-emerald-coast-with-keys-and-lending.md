@@ -1,6 +1,7 @@
 ---
 title: "Why Investors Buy Emerald Coast Homes With Our Team"
 date: 2026-11-15T07:15:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Why do investors buy Emerald Coast homes with Keys and Lending? Angee Kent and Jay Spurlin pair local property search with DSCR and rental-loan options."
 tags: ["emerald coast investors", "DSCR", "rental property", "keys and lending", "investment property", "Angee Kent"]
 keywords: ["why investors buy Emerald Coast homes", "DSCR loan Emerald Coast", "Emerald Coast rental property", "investment property Fort Walton Destin", "Keys and Lending investors"]
@@ -60,7 +61,7 @@ Long-term rentals near bases such as Eglin AFB and Hurlburt Field are a familiar
 
 Confirm legal use first. Then decide whether the loan should be underwritten on a lease or on short-term income. For town-level housing context, our recent [Emerald Coast housing market](/posts/emerald-coast-housing-market-november-2026/) post and local guides such as [Niceville](/posts/niceville-fl-home-buyer-guide/) or [Fort Walton Beach](/posts/fort-walton-beach-fl-home-buyer-guide/) can help you understand neighborhoods. Those posts are written for buyers, but the local detail is useful for investors too.
 
-Freddie Mac's 30-year conventional average was **7.11%** on November 12, 2026. That survey is for owner-occupied, conforming loans. Investor pricing is typically higher.
+Freddie Mac's 30-year conventional average eased to a seven-week low on November 12, 2026. That survey is for owner-occupied, conforming loans. Investor pricing is typically higher.
 
 ## Frequently Asked Questions
 
@@ -96,4 +97,4 @@ Visit **[www.keysandlending.com](https://www.keysandlending.com/)** to connect w
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. DSCR program terms described here are typical industry ranges and vary by lender. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. DSCR program terms described here are typical industry ranges and vary by lender. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

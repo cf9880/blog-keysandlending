@@ -1,6 +1,7 @@
 ---
 title: "Destin Harbor Lighted Boat Parade 2026: Where to Watch"
 date: 2026-11-27T17:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "The 40th Destin Harbor Lighted Boat Parade is Sunday, Dec. 13, 2026, at 6 p.m. See where to watch, what to expect, and tips for buying a home in Destin."
 tags: ["destin", "boat parade", "christmas events", "destin harbor", "okaloosa county", "destin homes"]
 keywords: ["destin lighted boat parade 2026", "destin christmas boat parade", "holiday on the harbor destin", "things to do in destin in december", "buying a home in destin fl"]
@@ -111,4 +112,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to connect with 
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

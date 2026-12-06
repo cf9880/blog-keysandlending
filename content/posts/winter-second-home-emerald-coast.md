@@ -1,6 +1,7 @@
 ---
 title: "Buying a Winter Second Home on the Emerald Coast: Loan Guide"
 date: 2026-11-28T14:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Dreaming of a winter second home on the Emerald Coast? Learn second home loan rules, down payment, condo checks, insurance and Amendment 3 tips."
 tags: ["second home", "emerald coast", "destin", "snowbirds", "condos", "florida real estate"]
 keywords: ["second home emerald coast", "winter home florida panhandle", "second home mortgage requirements", "destin condo second home", "snowbird home buying florida"]
@@ -113,4 +114,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to connect with 
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

@@ -1,6 +1,7 @@
 ---
 title: "Pace vs Milton FL: Home Buyer Guide for Winter 2026"
 date: 2026-12-01T06:50:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Buying a home in Pace or Milton FL? Compare October 2026 prices, days on market, loan options and local life in Santa Rosa County with Angee and Jay."
 tags: ["pace fl", "milton fl", "santa rosa county", "home buying", "usda loans", "emerald coast"]
 keywords: ["buying a home in pace fl", "milton fl homes for sale", "pace vs milton fl", "santa rosa county home prices", "usda loan santa rosa county"]
@@ -96,7 +97,7 @@ New to buying? Our [first-time home buyer guide for the Emerald Coast](/posts/fi
 
 ## What Would a Monthly Payment Look Like?
 
-Using Milton's $298,700 median as an example, 3.5% down means a base loan of about $288,250. At Freddie Mac's November 25, 2026 average of **7.21%** for a 30-year fixed, principal and interest would be about **$1,960 a month**, before taxes, insurance and mortgage insurance. This is only an illustration, not a quote, and FHA rates and fees differ from Freddie Mac's conventional average.
+Using Milton's $298,700 median as an example, 3.5% down means a base loan of about $288,250. Your monthly payment would include principal and interest on that loan, plus property taxes, homeowners insurance and mortgage insurance. Jay can run real numbers for your credit and loan type before you make an offer.
 
 ## What About Homestead and Insurance?
 

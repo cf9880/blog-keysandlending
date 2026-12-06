@@ -1,6 +1,7 @@
 ---
 title: "Emerald Coast Flood Insurance: Citizens' 2027 Rule Explained"
 date: 2026-12-03T06:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Starting Jan. 1, 2027, most Citizens home policies with wind coverage need flood insurance. What Emerald Coast buyers and owners should do now."
 tags: ["flood insurance", "citizens insurance", "emerald coast", "home buying", "nfip", "florida homeowners"]
 keywords: ["flood insurance emerald coast", "citizens flood insurance requirement 2027", "nfip reauthorization december 2026", "flood insurance home buyers florida panhandle", "do i need flood insurance in florida"]
@@ -139,4 +140,4 @@ Visit [www.keysandlending.com](https://www.keysandlending.com/) to connect with 
 
 ---
 
-*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation · NMLS 103035 · Jay Spurlin NMLS 183681 · Equal Housing Opportunity · This is not a commitment to lend. Real estate services provided by Angee Kent, REALTOR®, LPT Realty. Rates, programs, and terms are subject to change and borrower qualification. Rates shown are market averages, not offers. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
