@@ -43,7 +43,7 @@ We're Angee Kent, a REALTOR® with LPT Realty, and Jay Spurlin, a loan officer w
 
 ## What Is Crestview Known For?
 
-According to the [City of Crestview](https://www.cityofcrestview.org/257/History), the city was incorporated in 1916. After Okaloosa County was formed in 1915, Crestview became the county seat in 1917, and it still is today. Its name comes from its spot on a ridge between the Yellow and Shoal rivers.
+According to the [City of Crestview](https://www.cityofcrestview.org/community/history.php), the city was incorporated in 1916. After Okaloosa County was formed in 1915, Crestview became the county seat in 1917, and it still is today. Its name comes from its spot on a ridge between the Yellow and Shoal rivers.
 
 The city says its elevation of 235 feet makes it one of the highest points in Florida. Crestview sits about 50 miles east of Pensacola and 30 miles inland from the Gulf. The railroad that runs through town parallels the Old Spanish Trail, the historic route between Jacksonville and El Paso.
 

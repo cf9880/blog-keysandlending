@@ -44,7 +44,7 @@ We're **Angee Kent, REALTOR®, LPT Realty** and **Jay Spurlin (Coastal Funding C
 
 **Leasehold (definition):** the right to use land for a set term under a lease, plus ownership of the buildings on it. **Fee simple** is the full ownership most homes have, with land and building together.
 
-According to the [Santa Rosa Island Authority](https://www.sria-fla.com/about-santa-rosa-island-authority-sria):
+According to the [Santa Rosa Island Authority](https://www.sria-fla.com/1192/About-SRIA):
 
 - The Florida Legislature created the SRIA in **1947** after the federal government conveyed Santa Rosa Island to Escambia County.
 - Because of restrictions in that federal conveyance, **land on Pensacola Beach may not be purchased.** Instead, the SRIA leases it for terms of up to 99 years.
